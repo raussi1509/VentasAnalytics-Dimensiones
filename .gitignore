@@ -1,0 +1,6 @@
+.vs/
+**/bin/
+**/obj/
+**/*.user
+
+VentasAnalytics.Load/Temp/*.json
