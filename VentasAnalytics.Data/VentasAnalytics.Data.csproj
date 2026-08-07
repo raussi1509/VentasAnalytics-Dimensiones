@@ -7,7 +7,6 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <Folder Include="Models\Dwh\" />
     <Folder Include="Models\Excel\" />
     <Folder Include="Models\Results\" />
   </ItemGroup>

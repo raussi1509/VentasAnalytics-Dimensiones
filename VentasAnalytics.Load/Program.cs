@@ -3,6 +3,7 @@ using VentasAnalytics.Data.Repositories.Api;
 using VentasAnalytics.Data.Repositories.Db;
 using VentasAnalytics.Data.Repositories.Files;
 using VentasAnalytics.Data.Repositories.Csv;
+using VentasAnalytics.Data.Repositories.Dwh;
 using VentasAnalytics.Load;
 
 var builder = Host.CreateApplicationBuilder(args);
@@ -92,6 +93,10 @@ builder.Services.AddSingleton<ICustomerCsvRepository>(
 
         return new CustomerCsvRepository(fullPath);
     });
+
+builder.Services.AddSingleton<
+    IDimensionRepository,
+    DimensionRepository>();
 
 builder.Services.AddHostedService<Worker>();
 
